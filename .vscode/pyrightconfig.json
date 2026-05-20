@@ -1,0 +1,11 @@
+{
+  "typeCheckingMode": "off",
+  "pythonVersion": "3.10",
+  "venvPath": ".",
+  "exclude": ["**/__pycache__"],
+  "reportIncompatibleVariableOverride": "none",
+  "reportIncompatibleMethodOverride": "none",
+  "reportArgumentType": "none",
+  "reportGeneralTypeIssues": "none",
+  "reportOptionalMemberAccess": "none"
+}

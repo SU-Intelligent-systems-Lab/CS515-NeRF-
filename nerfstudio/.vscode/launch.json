@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Train Nerfacto",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "scripts.train",
+            "args": [
+                "nerfacto",
+                "--data", "data/nerfstudio/library",
+                "--output-dir", "outputs",
+                "--pipeline.model.num-coarse-samples", "64",
+                "--pipeline.model.num-importance-samples", "128",
+                "--pipeline.model.proposal-initial-sampler", "uniform",
+                "--pipeline.datamanager.train-num-rays-per-batch", "4096",
+                "--max-num-iterations", "30000",
+                "--pipeline.model.use-appearance-embedding", "True"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "CUDA_VISIBLE_DEVICES": "0"
+            }
+        }
+    ]
+}

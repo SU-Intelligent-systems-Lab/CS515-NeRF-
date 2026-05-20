@@ -273,7 +273,7 @@ def entrypoint():
     main(
         tyro.cli(
             AnnotatedBaseConfigUnion,
-            description=convert_markup_to_ansi(__doc__),
+            description=convert_markup_to_ansi(__doc__ or ""),
         )
     )
 
